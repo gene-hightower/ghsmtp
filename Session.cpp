@@ -107,7 +107,7 @@ that last octet for membership in the different lists are:
 /*
 char const* uribls[]{
     "dbl.spamhaus.org",
-    "multi.uribl.com",
+    "black.uribl.com",
 };
 */
 
